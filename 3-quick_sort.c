@@ -35,7 +35,7 @@ size_t partition(int *array, size_t size, size_t first, size_t last)
 
 	while (candidate < last)
 	{
-		if (array[candidate] < pivot)
+		if (array[candidate] <= pivot)
 		{
 			if (candidate != boundary)
 			{
